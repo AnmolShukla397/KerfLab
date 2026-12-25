@@ -1,0 +1,1611 @@
+{
+ "url": "http://localhost:9002",
+ "at": "2026-11-30T09:16:56.307Z",
+ "allow": [
+  "few-pictures"
+ ],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.48,
+    0.54,
+    0.84
+   ],
+   "motion": {
+    "elements": 19,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2341,
+     "screens": 2.6,
+     "words": 257,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 1,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 87.8,
+     "vw": 6.1,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.045,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.5,
+     "top": 143,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "lines": 2,
+     "size": 87.8,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Good builds begin on paper.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 87.8,
+      "vw": 6.1,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 143,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "The blade needs room, too.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 63.4,
+      "vw": 4.4,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1264,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From dimensions to the workshop.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 63.4,
+      "vw": 4.4,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 1712,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "KerfLab",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 100.8,
+      "vw": 7,
+      "font": "Archivo",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.69,
+      "top": 2139,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      63,
+      88,
+      101
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.9
+     },
+     "measureChars": 63,
+     "max": {
+      "size": 100.8,
+      "vw": 7,
+      "font": "Archivo",
+      "text": "KerfLab"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.07,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3efe4",
+     "bodyBgHsl": {
+      "h": 44,
+      "s": 0.38,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#dfd9c5",
+       "top": 534,
+       "hsl": {
+        "h": 46,
+        "s": 0.29,
+        "l": 0.82
+       }
+      },
+      {
+       "color": "#e3e7d9",
+       "top": 1622,
+       "hsl": {
+        "h": 77,
+        "s": 0.23,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#292f25",
+       "share": 0.87
+      },
+      {
+       "color": "#f3efe4",
+       "share": 0.05
+      },
+      {
+       "color": "#606354",
+       "share": 0.04
+      },
+      {
+       "color": "#525948",
+       "share": 0.02
+      },
+      {
+       "color": "#fffdf7",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#292f25",
+      "hsl": {
+       "h": 96,
+       "s": 0.12,
+       "l": 0.16
+      },
+      "fg": "#fffdf7"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 6,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Sign in",
+      "Create account",
+      "Plan a cut ↗",
+      "Explore the sample job"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.29
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": false,
+     "height": 98,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2341,
+    "margins": {
+     "left": 60,
+     "right": 60
+    },
+    "sections": [
+     {
+      "sel": "section.kerf-hero",
+      "tag": "section",
+      "top": 98,
+      "height": 436,
+      "words": 54,
+      "media": 0,
+      "middle": 305,
+      "heading": {
+       "text": "Good builds",
+       "size": 88,
+       "tag": "h1"
+      },
+      "left": 60,
+      "right": 264,
+      "textLeft": 60,
+      "textRight": 264,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cutting-stage",
+      "tag": "section",
+      "top": 534,
+      "height": 571,
+      "words": 42,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Cabinet workshop",
+       "size": 27,
+       "tag": "strong"
+      },
+      "left": 90,
+      "right": 60,
+      "textLeft": 90,
+      "textRight": 90,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#method.kerf-story.tech-story",
+      "tag": "section",
+      "top": 1174,
+      "height": 447,
+      "words": 58,
+      "media": 0,
+      "middle": 137,
+      "heading": {
+       "text": "The blade needs",
+       "size": 63,
+       "tag": "h2"
+      },
+      "left": 60,
+      "right": 162,
+      "textLeft": 60,
+      "textRight": 162,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.kerf-output.tech-story",
+      "tag": "section",
+      "top": 1622,
+      "height": 467,
+      "words": 84,
+      "media": 0,
+      "middle": 212,
+      "heading": {
+       "text": "From dimensions",
+       "size": 63,
+       "tag": "h2"
+      },
+      "left": 60,
+      "right": 167,
+      "textLeft": 60,
+      "textRight": 167,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 2089,
+      "height": 252,
+      "words": 12,
+      "media": 0,
+      "middle": 725,
+      "heading": {
+       "text": "KerfLab",
+       "size": 101,
+       "tag": "strong"
+      },
+      "left": 60,
+      "right": 60,
+      "textLeft": 60,
+      "textRight": 60,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Good builds begin on paper.",
+      "size": 88,
+      "top": 143,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 60,
+      "n": 8
+     },
+     {
+      "x": 728,
+      "n": 6
+     },
+     {
+      "x": 898,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 15,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.12,
+    "voidBox": {
+     "x": 600,
+     "y": 120,
+     "w": 840,
+     "h": 180
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.6,
+    0.68,
+    0.88
+   ],
+   "motion": {
+    "elements": 19,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 2589,
+     "screens": 2.5,
+     "words": 253,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 1,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 75.3,
+     "vw": 9.8,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.045,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 112,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "lines": 2,
+     "size": 75.3,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Good builds begin on paper.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 75.3,
+      "vw": 9.8,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 112,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "The blade needs room, too.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.4,
+      "top": 1332,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "From dimensions to the workshop.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1867,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "KerfLab",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 53.8,
+      "vw": 7,
+      "font": "Archivo",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2394,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 4,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      36,
+      54,
+      75
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.9
+     },
+     "measureChars": 71,
+     "max": {
+      "size": 75.3,
+      "vw": 9.8,
+      "font": "Archivo",
+      "text": "Good buildsbegin on paper."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.07,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3efe4",
+     "bodyBgHsl": {
+      "h": 44,
+      "s": 0.38,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#dfd9c5",
+       "top": 571,
+       "hsl": {
+        "h": 46,
+        "s": 0.29,
+        "l": 0.82
+       }
+      },
+      {
+       "color": "#e3e7d9",
+       "top": 1812,
+       "hsl": {
+        "h": 77,
+        "s": 0.23,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#292f25",
+       "share": 0.87
+      },
+      {
+       "color": "#f3efe4",
+       "share": 0.05
+      },
+      {
+       "color": "#606354",
+       "share": 0.04
+      },
+      {
+       "color": "#525948",
+       "share": 0.02
+      },
+      {
+       "color": "#fffdf7",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#292f25",
+      "hsl": {
+       "h": 96,
+       "s": 0.12,
+       "l": 0.16
+      },
+      "fg": "#fffdf7"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 6,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Sign in",
+      "Create account",
+      "Plan a cut ↗",
+      "Explore the sample job"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.19
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 82,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 2589,
+    "margins": {
+     "left": 32,
+     "right": 32
+    },
+    "sections": [
+     {
+      "sel": "section.kerf-hero",
+      "tag": "section",
+      "top": 82,
+      "height": 489,
+      "words": 54,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Good builds",
+       "size": 75,
+       "tag": "h1"
+      },
+      "left": 32,
+      "right": 189,
+      "textLeft": 32,
+      "textRight": 189,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cutting-stage",
+      "tag": "section",
+      "top": 571,
+      "height": 676,
+      "words": 42,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Cabinet workshop",
+       "size": 24,
+       "tag": "strong"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 56,
+      "textRight": 56,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#method.kerf-story.tech-story",
+      "tag": "section",
+      "top": 1277,
+      "height": 535,
+      "words": 58,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The blade needs",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 156,
+      "textLeft": 32,
+      "textRight": 156,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.kerf-output.tech-story",
+      "tag": "section",
+      "top": 1812,
+      "height": 542,
+      "words": 84,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "From dimensions",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 191,
+      "textLeft": 32,
+      "textRight": 191,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 2354,
+      "height": 236,
+      "words": 12,
+      "media": 0,
+      "middle": 229,
+      "heading": {
+       "text": "KerfLab",
+       "size": 54,
+       "tag": "strong"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Good builds begin on paper.",
+      "size": 75,
+      "top": 112,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 32,
+      "n": 15
+     }
+    ],
+    "leftBlocks": 15,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.52,
+    0.64,
+    0.86,
+    1
+   ],
+   "motion": {
+    "elements": 19,
+    "css": 19,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 2866,
+     "screens": 3.4,
+     "words": 253,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 1,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 2,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 2,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 50,
+     "vw": 12.8,
+     "font": "Archivo",
+     "weight": 400,
+     "tracking": -0.045,
+     "leading": 1.03,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 112,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Good builds begin on paper.",
+     "words": 5,
+     "lines": 2,
+     "size": 50,
+     "font": "Archivo"
+    },
+    "headings": [
+     {
+      "text": "Good builds begin on paper.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 50,
+      "vw": 12.8,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.045,
+      "leading": 1.03,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 112,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Cabinet workshop",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 700,
+      "tracking": -0.03,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 689,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "The blade needs room, too.",
+      "words": 5,
+      "chars": 26,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 1449,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Part A",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.43,
+      "top": 1711,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Part B",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.43,
+      "top": 1711,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "From dimensions to the workshop.",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Archivo",
+      "weight": 400,
+      "tracking": -0.035,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2058,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "KerfLab",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Archivo",
+      "weight": 500,
+      "tracking": -0.06,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2684,
+      "tag": "strong",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Archivo",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      36,
+      40,
+      50
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Archivo",
+      "size": 16,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.9
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 50,
+      "vw": 12.8,
+      "font": "Archivo",
+      "text": "Good buildsbegin on paper."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.07,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3efe4",
+     "bodyBgHsl": {
+      "h": 44,
+      "s": 0.38,
+      "l": 0.92
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#dfd9c5",
+       "top": 665,
+       "hsl": {
+        "h": 46,
+        "s": 0.29,
+        "l": 0.82
+       }
+      },
+      {
+       "color": "#e3e7d9",
+       "top": 2003,
+       "hsl": {
+        "h": 77,
+        "s": 0.23,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#292f25",
+       "share": 0.87
+      },
+      {
+       "color": "#f3efe4",
+       "share": 0.05
+      },
+      {
+       "color": "#606354",
+       "share": 0.04
+      },
+      {
+       "color": "#525948",
+       "share": 0.02
+      },
+      {
+       "color": "#fffdf7",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#292f25",
+      "hsl": {
+       "h": 96,
+       "s": 0.12,
+       "l": 0.16
+      },
+      "fg": "#fffdf7"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 5,
+     "radius": 2,
+     "height": 42,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Sign in",
+      "Create account",
+      "Plan a cut ↗",
+      "Explore the sample job"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 82,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "archivo"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 2866,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section.kerf-hero",
+      "tag": "section",
+      "top": 82,
+      "height": 583,
+      "words": 54,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Good builds",
+       "size": 50,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 27,
+      "textLeft": 20,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.cutting-stage",
+      "tag": "section",
+      "top": 665,
+      "height": 699,
+      "words": 42,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Cabinet workshop",
+       "size": 24,
+       "tag": "strong"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 44,
+      "textRight": 44,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#method.kerf-story.tech-story",
+      "tag": "section",
+      "top": 1394,
+      "height": 609,
+      "words": 58,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "The blade needs",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 30,
+      "textLeft": 20,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.kerf-output.tech-story",
+      "tag": "section",
+      "top": 2003,
+      "height": 641,
+      "words": 84,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "From dimensions",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 23,
+      "textLeft": 20,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.public-footer",
+      "tag": "footer",
+      "top": 2644,
+      "height": 222,
+      "words": 12,
+      "media": 0,
+      "middle": 52,
+      "heading": {
+       "text": "KerfLab",
+       "size": 40,
+       "tag": "strong"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Good builds begin on paper.",
+      "size": 50,
+      "top": 112,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 15
+     }
+    ],
+    "leftBlocks": 15,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f3efe4, text #f3efe4, text #fffdf7).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "10 different font sizes (14, 15, 16, 18, 19, 20, 23, 63, 88, 101).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/anmolshukla/Documents/Codex/2026-11-03/skill-creator-users-anmolshukla-codex-skills-3/work/PracticalLab/kerflab/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

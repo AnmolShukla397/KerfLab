@@ -1,0 +1,29 @@
+[
+  {
+    "width": 1440,
+    "findings": [
+      {
+        "level": "WARN",
+        "id": "ragged-row",
+        "width": 1440,
+        "message": "1 pair(s) of cards in one row end at different heights (by 162px).",
+        "fix": "Cards that share a row share a bottom edge: balance them by their content (the same number of rows, a block of similar height beside it), or stack them. In testing, ragged rows were marked down every time."
+      },
+      {
+        "level": "WARN",
+        "id": "size-count",
+        "width": 1440,
+        "message": "11 font sizes (12, 13, 14, 16, 20, 21, 22, 23, 28, 29, 30).",
+        "fix": "App screens use 4-9 sizes (median 6): a scale such as 12/14/16/24 with one figure size."
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "findings": []
+  },
+  {
+    "width": 390,
+    "findings": []
+  }
+]

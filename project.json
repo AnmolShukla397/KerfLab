@@ -1,0 +1,7 @@
+{
+  "id": "kerflab",
+  "name": "KerfLab",
+  "color": "#a44720",
+  "description": "Plan rectangular cuts on limited sheet stock with kerf.",
+  "port": 9002
+}

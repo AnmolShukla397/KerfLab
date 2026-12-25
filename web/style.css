@@ -1,0 +1,368 @@
+:root {
+  --ground: #f3efe4;
+  --surface: #fffdf7;
+  --raised: #e8e2d3;
+  --ink: #292f25;
+  --muted: #606354;
+  --accent: #9f431f;
+  --primary: #2f3d2c;
+  --primary-ink: #fffdf4;
+  --primary-hover: #43533b;
+  --control: #a9ad9b;
+  --line: #d5d4c5;
+  --positive: #36502d;
+  --positive-bg: #dce9cf;
+  --negative: #9a3e1b;
+  --negative-bg: #f4dfcc;
+  --footer-ground: #2f3d2c;
+  --footer-ink: #f3efe4;
+  --wood: #ccaa75;
+  --sheet: #f0e5cb;
+  --sheet-ink: #292f25;
+  --radius: 3px;
+  --button-radius: 2px;
+}
+h1,
+h2 {
+  font-weight: 400;
+}
+.kerf-hero {
+  padding: 45px var(--margin) 42px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: end;
+  gap: 8vw;
+}
+.kerf-hero h1 {
+  font-size: clamp(58px, 6.1vw, 92px);
+  letter-spacing: -0.045em;
+}
+.kerf-hero .hero-copy > p {
+  font-size: 20px;
+  max-width: 45ch;
+}
+.kerf-facts {
+  max-width: 32ch;
+  padding-bottom: 4px;
+}
+.kerf-facts p {
+  font-size: 20px;
+  margin-bottom: 24px;
+}
+.kerf-facts > span {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+.cutting-stage {
+  margin: 0 var(--margin) 70px;
+  background: #dfd9c5;
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  min-height: 530px;
+  position: relative;
+  overflow: hidden;
+}
+.cutting-caption {
+  padding: 36px 0 30px 30px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+  justify-content: center;
+}
+.cutting-caption strong {
+  font-size: 27px;
+  letter-spacing: -0.03em;
+}
+.cutting-caption p {
+  font-size: 15px;
+}
+.cutting-caption .caption {
+  font-size: 13px;
+}
+.cutting-caption button {
+  border-color: #777f67;
+}
+.kerf-slider {
+  display: grid;
+  width: 100%;
+  gap: 8px;
+  font-size: 14px;
+}
+.kerf-slider input {
+  accent-color: #9f431f;
+}
+.kerf-slider output {
+  font-variant-numeric: tabular-nums;
+}
+.cut-canvas {
+  min-height: 490px;
+  height: 100%;
+  position: relative;
+}
+.scene {
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+.scene canvas {
+  display: block;
+}
+.stage-bottom {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 30px;
+  border-top: 1px solid #b5b69f;
+  font-size: 13px;
+}
+.kerf-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9vw;
+}
+.cut-explainer {
+  display: grid;
+  grid-template-columns: 1fr 12px 1fr;
+  padding-top: 12px;
+  align-self: center;
+}
+.material {
+  height: 190px;
+  background: #ccaa75;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+.kerf-gap {
+  background: #9f431f;
+  position: relative;
+}
+.kerf-gap span {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+}
+.cut-explainer > p {
+  grid-column: 1/-1;
+  font-size: 14px;
+  margin-top: 22px;
+}
+.kerf-output {
+  background: #e3e7d9;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 7vw;
+}
+.kerf-output > div {
+  display: grid;
+  gap: 28px;
+}
+.kerf-output h3 {
+  margin-bottom: 8px;
+}
+.cut-work-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 22px;
+}
+.check-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.plan-stage {
+  height: 550px;
+  display: grid;
+  place-items: center;
+  background: #eee9da;
+}
+.sheet-drawing {
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+}
+.svg-part {
+  cursor: pointer;
+}
+.part-list {
+  display: grid;
+  margin: 16px 0;
+}
+.part-list button {
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+  display: grid;
+  gap: 3px;
+  text-align: left;
+  font-weight: 400;
+}
+.part-list button strong {
+  font-size: 14px;
+}
+.part-list button span {
+  font-size: 13px;
+}
+.part-list button small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.part-list button[aria-pressed="true"] {
+  background: var(--raised);
+  padding-left: 12px;
+}
+.exports {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+.selected-part {
+  display: grid;
+  gap: 5px;
+  font-size: 14px;
+  padding: 16px 0;
+}
+.selected-part span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.unplaced {
+  margin-top: 24px;
+}
+.unplaced > p {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.stock-fields {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.part-form {
+  min-width: 680px;
+}
+.part-form td {
+  padding: 10px 5px;
+}
+.part-form td:first-child {
+  min-width: 170px;
+}
+.part-form td:not(:first-child) {
+  min-width: 100px;
+}
+.part-form td:nth-last-child(-n + 2) {
+  min-width: 65px;
+}
+.part-form td input {
+  padding: 9px;
+}
+.kerflab button.primary {
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 140ms;
+}
+.kerflab button.primary:active:not(:disabled) {
+  transform: translateY(2px);
+}
+.cutting-caption .caption {
+  color: #525948;
+}
+@media (max-width: 1000px) {
+  .cutting-stage {
+    grid-template-columns: 250px 1fr;
+  }
+  .cutting-caption {
+    padding-left: 24px;
+  }
+  .kerf-hero {
+    gap: 35px;
+  }
+  .kerf-hero h1 {
+    font-size: 7vw;
+  }
+}
+@media (max-width: 800px) {
+  .kerf-hero {
+    grid-template-columns: 1fr;
+    padding-top: 30px;
+    gap: 28px;
+  }
+  .kerf-hero h1 {
+    font-size: clamp(50px, 9.8vw, 80px);
+  }
+  .kerf-facts {
+    max-width: none;
+  }
+  .kerf-facts p {
+    font-size: 17px;
+    margin-bottom: 12px;
+  }
+  .kerf-facts > span {
+    display: inline;
+    margin-right: 14px;
+    font-size: 13px;
+  }
+  .cutting-stage {
+    grid-template-columns: 1fr;
+    margin-bottom: 30px;
+  }
+  .cutting-caption {
+    padding: 24px 24px 0;
+    gap: 15px;
+  }
+  .cutting-caption strong {
+    font-size: 24px;
+  }
+  .kerf-slider {
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+  .cut-canvas {
+    height: 350px;
+    min-height: 350px;
+  }
+  .stage-bottom {
+    padding: 18px 24px;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .kerf-story,
+  .kerf-output {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .cut-work-grid {
+    grid-template-columns: 1fr;
+  }
+  .plan-stage {
+    height: 420px;
+  }
+  .stock-fields {
+    grid-template-columns: 1fr 1fr;
+  }
+  .material {
+    height: 150px;
+  }
+  .kerf-output h2 {
+    max-width: 100%;
+  }
+  .cut-work-grid .tabs button {
+    font-size: 13px;
+  }
+}
+
+.tech-story p {
+  color: var(--ink);
+}

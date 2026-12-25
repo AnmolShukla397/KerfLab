@@ -1,0 +1,34 @@
+{
+  "stock": {
+    "width": 1220,
+    "height": 2440,
+    "quantity": 2
+  },
+  "kerf": 3,
+  "parts": [
+    {
+      "id": "side",
+      "name": "Cabinet side",
+      "width": 540,
+      "height": 900,
+      "quantity": 4,
+      "rotate": false
+    },
+    {
+      "id": "shelf",
+      "name": "Shelf",
+      "width": 500,
+      "height": 520,
+      "quantity": 4,
+      "rotate": true
+    },
+    {
+      "id": "rail",
+      "name": "Top rail",
+      "width": 1100,
+      "height": 100,
+      "quantity": 2,
+      "rotate": true
+    }
+  ]
+}
